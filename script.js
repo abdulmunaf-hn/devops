@@ -1,0 +1,1 @@
+var munaf= document.getElementById(h2)
